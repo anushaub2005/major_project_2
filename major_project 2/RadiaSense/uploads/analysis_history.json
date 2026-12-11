@@ -1,0 +1,35 @@
+[
+  {
+    "id": "RAD-ANA-9821A4B0",
+    "date": "2026-11-28 18:40:15",
+    "modality": "Chest X-Ray",
+    "prediction": "Abnormal (Pneumonia)",
+    "status": "Abnormal",
+    "confidence": 91.2,
+    "image_url": "/samples/xray/pneumonia_chest_02.png",
+    "overlay_url": "/samples/xray/pneumonia_chest_02_mask.png",
+    "report_id": "RAD-E9812A"
+  },
+  {
+    "id": "RAD-ANA-7712C12D",
+    "date": "2026-11-28 17:15:20",
+    "modality": "Brain MRI",
+    "prediction": "Glioma",
+    "status": "Tumor Detected",
+    "confidence": 93.2,
+    "image_url": "/samples/mri/glioma_tumor_02.png",
+    "overlay_url": "/samples/mri/glioma_tumor_02_mask.png",
+    "report_id": "RAD-B1044C"
+  },
+  {
+    "id": "RAD-ANA-5509F89E",
+    "date": "2026-11-28 15:30:10",
+    "modality": "Chest X-Ray",
+    "prediction": "Normal",
+    "status": "Normal",
+    "confidence": 95.4,
+    "image_url": "/samples/xray/normal_chest_01.png",
+    "overlay_url": "/samples/xray/normal_chest_01.png",
+    "report_id": "RAD-A4429E"
+  }
+]
